@@ -14,3 +14,22 @@
 
 * James Gosling - founder of java
 Currently, Java is used in internet programming, mobile devices, games, e-business solutions, etc. There are given the significant points that describe the history of Java.
+
+## Features of Java
+
+The primary objective of Java programming language creation was to make it portable, simple and secure programming language. Apart from this, there are also some excellent features which play an important role in the popularity of this language. The features of Java are also known as java buzzwords.
+
+A list of most important features of Java language is given below.
+
+* Simple
+* Object-Oriented
+* Portable
+* Platform independent
+* Secured
+* Robust
+* Architecture neutral
+* Interpreted
+* High Performance
+* Multithreaded
+* Distributed
+* Dynamic
