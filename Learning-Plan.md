@@ -10,4 +10,3 @@
 1. While # For # Iteration Statement # Loops
 1. Nested Loops # Iteration Statement
 1. Break and Continue
-1. Class and Object
