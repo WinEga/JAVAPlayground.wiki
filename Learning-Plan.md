@@ -1,5 +1,6 @@
-### Quick Team intro and setting up the agenda and expectations.
-### Github and branching concepts with few examples then start with Day 1's topics.
+## Quick Team intro and kick start
+* Setting up the agenda and expectations
+* Github and branching concepts with few examples then start with Day 1's topics
 
 # Day 1:
 
