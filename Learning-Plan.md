@@ -1,3 +1,6 @@
+### Quick Team intro and setting up the agenda and expectations.
+### Github and branching concepts with few examples then start with Day 1's topics.
+
 # Day 1:
 
 * How Java Works? JVM, JRE and JDK
