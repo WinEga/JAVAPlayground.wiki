@@ -16,3 +16,10 @@
 * Class and Object
 * Constructor Example
 * This keyword
+
+# Day 3:
+
+* Method and Constructor Overloading
+* Static Keyword
+* Inner  Class
+* Array 1D # 2D # Jagged Array
