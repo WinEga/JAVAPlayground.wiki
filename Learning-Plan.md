@@ -1,4 +1,4 @@
-## Quick Team intro and kick start
+## Quick Team intro and kick start :green_apple:
 * Setting up the agenda and expectations
 * Github and branching concepts with few examples then start with Day 1's topics
 
