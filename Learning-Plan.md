@@ -1,12 +1,18 @@
 # Day 1:
 
-1. How Java Works? JVM, JRE and JDK
-1. Variable examples
-1. Primitive Data Type
-1. Naming Convention
-1. Arithmetic Operators
-1. If Else # Selection Statement
-1. Ternary & Switch Selection Statement
-1. While # For # Iteration Statement # Loops
-1. Nested Loops # Iteration Statement
-1. Break and Continue
+* How Java Works? JVM, JRE and JDK
+* Variable examples
+* Primitive Data Type
+* Naming Convention
+* Arithmetic Operators
+* If Else # Selection Statement
+* Ternary & Switch Selection Statement
+
+# Day 2:
+
+* While # For # Iteration Statement # Loops
+* Nested Loops # Iteration Statement
+* Break and Continue
+* Class and Object
+* Constructor Example
+* This keyword
