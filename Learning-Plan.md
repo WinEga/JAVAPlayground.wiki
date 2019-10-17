@@ -13,13 +13,12 @@
 * Ternary & Switch Selection Statement
 
 # Day 2:
-
-* While # For # Iteration Statement # Loops
-* Nested Loops # Iteration Statement
-* Break and Continue
+* How to create branch in GitHub? and push into Git repo
 * Class and Object
 * Constructor Example
 * This keyword
+* Push the code and create pull request in GitHub
+* Merge the changes into master branch
 
 # Day 3:
 
